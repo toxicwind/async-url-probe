@@ -7,3 +7,5 @@ __pycache__/
 *.token
 .env
 secrets/
+_git/
+.git/
